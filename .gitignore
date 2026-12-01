@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+reports/
+chunks.jsonl
+chunks.json
+.env
+providers.local.json
+endpoints.local.json
