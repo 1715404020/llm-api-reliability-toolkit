@@ -1,0 +1,40 @@
+[
+  {
+    "name": "openai-chat",
+    "url": "http://127.0.0.1:8911/chat",
+    "method": "GET",
+    "expect_status": [200],
+    "expect_substring": "ALIVE",
+    "timeout": 5
+  },
+  {
+    "name": "gemini-chat",
+    "url": "http://127.0.0.1:8912/chat",
+    "method": "GET",
+    "expect_status": [200],
+    "expect_substring": "ALIVE",
+    "timeout": 5
+  },
+  {
+    "name": "anthropic-chat",
+    "url": "http://127.0.0.1:8913/chat",
+    "method": "GET",
+    "expect_status": [200],
+    "timeout": 5
+  },
+  {
+    "name": "deepseek-chat",
+    "url": "http://127.0.0.1:8914/chat",
+    "method": "GET",
+    "expect_status": [200],
+    "timeout": 5
+  },
+  {
+    "name": "openrouter-chat",
+    "url": "http://127.0.0.1:8915/chat",
+    "method": "GET",
+    "expect_status": [200],
+    "expect_substring": "ALIVE",
+    "timeout": 5
+  }
+]
