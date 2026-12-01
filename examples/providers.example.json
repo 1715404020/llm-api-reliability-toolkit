@@ -1,0 +1,54 @@
+"""
+Multi-provider OpenAI-compatible router - provider configuration example.
+
+Copy to providers.json in your project root and edit.
+Keys are read from environment variables named in `api_key_env` - never put the
+key itself in this file, never commit it.
+
+Every provider must speak the OpenAI /v1/chat/completions dialect.
+For Anthropic / Gemini native APIs, either use an OpenAI-compatible gateway
+or convert the payload in your own adapter layer before it reaches the router.
+"""
+
+[
+  {
+    "name": "openai",
+    "base_url": "https://api.openai.com/v1",
+    "model": "gpt-4o-mini",
+    "api_key_env": "OPENAI_API_KEY",
+    "weight": 10,
+    "supports_streaming": true
+  },
+  {
+    "name": "anthropic",
+    "base_url": "https://api.anthropic.com/v1",
+    "model": "claude-3-5-sonnet-latest",
+    "api_key_env": "ANTHROPIC_API_KEY",
+    "weight": 8,
+    "supports_streaming": true
+  },
+  {
+    "name": "deepseek",
+    "base_url": "https://api.deepseek.com/v1",
+    "model": "deepseek-chat",
+    "api_key_env": "DEEPSEEK_API_KEY",
+    "weight": 6,
+    "supports_streaming": true
+  },
+  {
+    "name": "gemini",
+    "base_url": "https://generativelanguage.googleapis.com/v1beta/openai",
+    "model": "gemini-2.0-flash",
+    "api_key_env": "GEMINI_API_KEY",
+    "weight": 5,
+    "supports_streaming": true
+  },
+  {
+    "name": "openrouter",
+    "base_url": "https://openrouter.ai/api/v1",
+    "model": "openai/gpt-4o-mini",
+    "api_key_env": "OPENROUTER_API_KEY",
+    "weight": 3,
+    "supports_streaming": true
+  }
+]

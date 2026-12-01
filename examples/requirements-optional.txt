@@ -1,0 +1,12 @@
+# Optional extras - the three scripts run on the standard library alone.
+# Install these only if the buyer's documents need them.
+
+# PDF text extraction (rag_ingest.py --input report.pdf)
+pypdf>=4.0
+
+# DOCX text extraction (rag_ingest.py --input contract.docx)
+python-docx>=1.1
+
+# OCR for scanned PDFs - NOT a pip dependency, install the binary separately:
+#   ocrmypdf  (https://ocrmypdf.readthedocs.io)   -> adds a text layer to scans
+#   pytesseract + Tesseract OCR
